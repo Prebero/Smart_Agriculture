@@ -1,0 +1,63 @@
+/* Dashboard CSS - Additional styling for Smart Agriculture Dashboard */
+
+/* Responsive design improvements */
+@media (max-width: 768px) {
+    .stats-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .stat-card {
+        width: 80%;
+        margin: 10px 0;
+    }
+    
+    .chart-container {
+        width: 95%;
+        padding: 15px;
+    }
+}
+
+/* Enhanced card styling */
+.stat-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Loading states */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Chart improvements */
+.chart-container canvas {
+    max-height: 400px;
+}
+
+/* Header improvements */
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+    font-weight: 600;
+}
+
+/* Footer improvements */
+footer {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/* Error message styling */
+.error-message {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
